@@ -7,7 +7,7 @@ Pages:  Landing → Form → Attention → Reading → Memory → Results
 • ML prediction uses sklearn LogisticRegression trained on synthetic data.
 • Reading test uses Web Speech API mic → browser transcript → difflib accuracy.
 """
-import 
+import time
 import streamlit as st
 # ── Page config (must be very first Streamlit call) ────────────────────────────
 st.set_page_config(
