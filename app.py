@@ -67,7 +67,6 @@ header,#MainMenu,footer,.stDeployButton { display:none!important; }
 
 /* Cards */
 .rcard { background:white; border-radius:var(--radius); border:1px solid var(--border); padding:1.8rem; box-shadow:var(--shadow); margin-bottom:1.4rem; }
-
 /* Metrics */
 .met { background:white; border-radius:14px; border:1px solid var(--border); padding:1.2rem; text-align:center; box-shadow:0 2px 10px rgba(91,106,255,.06); }
 .met-v { font-size:2rem; font-weight:800; line-height:1.1; }
