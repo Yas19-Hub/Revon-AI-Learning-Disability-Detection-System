@@ -529,7 +529,7 @@ def page_results():
 # ══════════════════════════════════════════════════════════════════════════════
 
 _page = st.session_state.page
-
+if   _page == "landing":   page_landing()
 elif _page == "form":      page_form()
 elif _page == "attention": page_attention()
 elif _page == "reading":   page_reading()
